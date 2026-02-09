@@ -1,0 +1,16 @@
+[
+  {
+    "id": "computer_science",
+    "name": "Computer Science",
+    "durationYears": 4,
+    "difficulty": 5,
+    "baseStressPerYear": 10
+  },
+  {
+    "id": "business_analytics",
+    "name": "Business Analytics",
+    "durationYears": 4,
+    "difficulty": 3,
+    "baseStressPerYear": 8
+  }
+]

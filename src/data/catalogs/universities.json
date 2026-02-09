@@ -1,0 +1,37 @@
+[
+  {
+    "id": "chula",
+    "name": "Chulalongkorn International College",
+    "region": "Bangkok, Thailand",
+    "tuitionPerYear": 380000,
+    "livingCostPerYear": 180000,
+    "applicationFeeDefault": 4000,
+    "requirements": {
+      "minSAT": 1300,
+      "minIELTS": 6.5
+    }
+  },
+  {
+    "id": "mahidol",
+    "name": "Mahidol University International Program",
+    "region": "Nakhon Pathom, Thailand",
+    "tuitionPerYear": 320000,
+    "livingCostPerYear": 170000,
+    "applicationFeeDefault": 3500,
+    "requirements": {
+      "minSAT": 1200,
+      "minIELTS": 6.0
+    }
+  },
+  {
+    "id": "cmu",
+    "name": "Chiang Mai University",
+    "region": "Chiang Mai, Thailand",
+    "tuitionPerYear": 220000,
+    "livingCostPerYear": 140000,
+    "applicationFeeDefault": 2500,
+    "requirements": {
+      "minSAT": 1100
+    }
+  }
+]
